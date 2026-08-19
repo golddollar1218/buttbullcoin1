@@ -1,35 +1,23 @@
-// ─────────────────────────────────────────────
-//  CONFIG — Update these when your token launches
-// ─────────────────────────────────────────────
 const CONFIG = {
-  tokenAddress: "9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump",
-
-  // Optional: DexScreener pair address (overrides tokenAddress for chart)
+  tokenAddress: "TBA",
   dexScreenerPair: "",
-
-  // pump.fun coin page — auto-built from tokenAddress if left empty
   pumpFunUrl: "",
-
-  twitter: "https://x.com/buttbullsol",
-  telegram: "https://t.me/buttbullsol",
+  twitter: "https://x.com/BUTTBULL_ANSEM",
+  telegram: "https://t.me/BUTTBULL_ANSEM",
 };
 
-const PLACEHOLDER_CA = "9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump";
-
 function isTokenLive() {
-  const addr = CONFIG.tokenAddress;
-  return Boolean(addr) && addr !== "9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump";
+  return Boolean(CONFIG.tokenAddress);
 }
 
 function getChartId() {
-  if (CONFIG.dexScreenerPair) return CONFIG.dexScreenerPair;
-  return isTokenLive() ? CONFIG.tokenAddress : "";
+  return CONFIG.dexScreenerPair || CONFIG.tokenAddress || "";
 }
 
 function getPumpFunUrl() {
   if (CONFIG.pumpFunUrl) return CONFIG.pumpFunUrl;
-  if (isTokenLive()) return `https://pump.fun/coin/9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump/coin/${CONFIG.tokenAddress}`;
-  return "https://pump.fun/coin/9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump";
+  if (CONFIG.tokenAddress) return `https://pump.fun/coin/${CONFIG.tokenAddress}`;
+  return "https://pump.fun";
 }
 
 function buildDexScreenerEmbedUrl(id) {
@@ -46,14 +34,14 @@ function buildDexScreenerEmbedUrl(id) {
     chartType: "usd",
     interval: "15",
   });
-  return `https://dexscreener.com/solana/9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump/${id}?${params.toString()}`;
+  return `https://dexscreener.com/solana/${id}?${params.toString()}`;
 }
 
 function initContract() {
   const display = document.getElementById("ca-display");
   const copyBtn = document.getElementById("copy-ca");
   const toast = document.getElementById("copy-toast");
-  const address = isTokenLive() ? CONFIG.tokenAddress : PLACEHOLDER_CA;
+  const address = CONFIG.tokenAddress || "CA not set";
 
   display.textContent = address;
 
@@ -67,13 +55,11 @@ function initContract() {
 
     try {
       await navigator.clipboard.writeText(CONFIG.tokenAddress);
-      copyBtn.classList.add("copied");
       copyBtn.querySelector("span").textContent = "Copied!";
       toast.textContent = "Contract address copied!";
       toast.classList.add("show");
 
       setTimeout(() => {
-        copyBtn.classList.remove("copied");
         copyBtn.querySelector("span").textContent = "Copy";
         toast.classList.remove("show");
       }, 2500);
@@ -94,18 +80,18 @@ function initChart() {
   if (!chartId) {
     iframe.classList.add("hidden");
     placeholder.classList.remove("hidden");
-    link.href = "https://dexscreener.com/solana/9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump";
+    link.href = "https://dexscreener.com/solana";
     link.textContent = "Browse Solana pairs on DexScreener →";
     return;
   }
 
   iframe.src = buildDexScreenerEmbedUrl(chartId);
-  link.href = `https://dexscreener.com/solana/9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump/${chartId}`;
+  link.href = `https://dexscreener.com/solana/${chartId}`;
 }
 
 function initNav() {
-  const toggle = document.querySelector(".nav-toggle");
-  const links = document.querySelector(".nav-links");
+  const toggle = document.querySelector(".menu-btn");
+  const links = document.querySelector(".dock-nav");
 
   toggle.addEventListener("click", () => {
     const open = links.classList.toggle("open");
@@ -123,7 +109,7 @@ function initNav() {
 function initMemeLightbox() {
   const lightbox = document.getElementById("meme-lightbox");
   const lightboxImg = document.getElementById("meme-lightbox-img");
-  const closeBtn = lightbox.querySelector(".meme-lightbox-close");
+  const closeBtn = lightbox.querySelector(".lightbox-close");
 
   function openMeme(src, alt) {
     lightboxImg.src = src;
@@ -138,7 +124,7 @@ function initMemeLightbox() {
     document.body.style.overflow = "";
   }
 
-  document.querySelectorAll(".meme-card").forEach((card) => {
+  document.querySelectorAll(".meme").forEach((card) => {
     card.addEventListener("click", () => {
       const img = card.querySelector("img");
       openMeme(card.dataset.meme || img.src, img.alt);

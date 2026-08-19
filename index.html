@@ -4,216 +4,286 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ButtBull Coin — $BUTTBULL</title>
-  <meta name="description" content="ButtBull Coin ($BUTTBULL) — the cheekiest bull on Solana. Two cheeks. One charge. Zero shame." />
+  <meta name="description" content="BULLSHIT is printing because Ansem lit the bull. $BUTTBULL is the same animal from the other end — the part that actually charges." />
   <meta property="og:title" content="ButtBull Coin — $BUTTBULL" />
-  <meta property="og:description" content="The market wanted a bull. The timeline wanted a joke. $BUTTBULL is both." />
+  <meta property="og:description" content="The other end of BULLSHIT. Same bull. Same fire. Different cheek." />
   <meta property="og:image" content="banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="logo.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="grid-bg" aria-hidden="true"></div>
-  <div class="noise"></div>
-  <div class="floating-deco" aria-hidden="true">
-    <span class="deco deco-1">B</span>
-    <span class="deco deco-2">◆</span>
-    <span class="deco deco-3">B</span>
-    <span class="deco deco-4">▲</span>
-    <span class="deco deco-5">B</span>
-    <span class="deco deco-6">◆</span>
-  </div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb-a" aria-hidden="true"></div>
+  <div class="glow-orb glow-orb-b" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <nav class="nav">
-      <a href="#" class="nav-brand">
-        <img src="logo.png" alt="ButtBull Coin logo" class="nav-logo" />
-        <span class="nav-title">$BUTTBULL</span>
+  <header class="dock">
+    <a href="#top" class="dock-brand">
+      <span class="iris">
+        <img src="logo.png" alt="ButtBull Coin" />
+      </span>
+      <span class="dock-name">
+        <strong>BUTTBULL</strong>
+        <em>$BUTTBULL</em>
+      </span>
+    </a>
+    <nav class="dock-nav" id="dock-nav">
+      <a href="#signal">Signal</a>
+      <a href="#thesis">Thesis</a>
+      <a href="#memes">Memes</a>
+      <a href="#chart">Chart</a>
+      <a href="#buy">Buy</a>
+      <a href="https://t.me/BUTTBULL_ANSEM" data-telegram target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
       </a>
-      <ul class="nav-links">
-        <li><a href="#about">Lore</a></li>
-        <li><a href="#origin">Origin</a></li>
-        <li><a href="#memes">Memes</a></li>
-        <li><a href="#chart">Chart</a></li>
-        <li><a href="#buy">Buy</a></li>
-        <li class="nav-socials">
-          <a href="https://t.me/buttbullsol" data-telegram target="_blank" rel="noopener noreferrer" class="nav-social nav-tg" aria-label="Telegram">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-          </a>
-          <a href="https://x.com/buttbullsol" data-twitter target="_blank" rel="noopener noreferrer" class="nav-social nav-x" aria-label="X / Twitter">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-        </li>
-      </ul>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="https://x.com/BUTTBULL_ANSEM" data-twitter target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="X">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://pump.fun/coin/TBA" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-buy">Buy $BUTTBULL</a>
     </nav>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
   </header>
 
-  <section class="hero" id="top">
-    <div class="hero-banner">
-      <img src="hero-bg.png" alt="" class="hero-banner-img" />
-      <div class="hero-vignette" aria-hidden="true"></div>
-      <div class="hero-overlay"></div>
-    </div>
-    <div class="hero-content">
-      <div class="hero-badges">
-        <span class="badge badge-pump">pump.fun</span>
-        <span class="badge badge-sol">Solana</span>
-      </div>
-      <p class="hero-eyebrow">THE CHEEKIEST BULL ON SOLANA</p>
-      <h1 class="hero-title">
-        <span class="title-metal">BUTT</span>
-        <span class="title-white">BULL</span>
-      </h1>
-      <p class="hero-ticker">$BUTTBULL</p>
-      <p class="hero-tagline">He didn't pick a face. He sat on one.</p>
-      <div class="hero-actions">
-        <a href="https://pump.fun/coin/9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-pump">Buy on pump.fun</a>
-        <a href="https://t.me/buttbullsol" data-telegram target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-          Telegram
-        </a>
-        <a href="https://x.com/buttbullsol" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          Follow
-        </a>
-      </div>
+  <section class="billboard" id="top">
+    <img src="banner.png" alt="ButtBull Coin — the bull from behind, horns lit green" class="billboard-img" />
+    <div class="billboard-shade" aria-hidden="true"></div>
+    <div class="billboard-seal">
+      <span class="iris iris-lg">
+        <img src="logo.png" alt="" />
+      </span>
     </div>
   </section>
 
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>BUTTBULL COIN</span><span>◆</span><span>$BUTTBULL</span><span>◆</span><span>CHARGE</span><span>◆</span><span>CHEEKS</span><span>◆</span><span>SOLANA</span><span>◆</span>
-      <span>BUTTBULL COIN</span><span>◆</span><span>$BUTTBULL</span><span>◆</span><span>CHARGE</span><span>◆</span><span>CHEEKS</span><span>◆</span><span>SOLANA</span><span>◆</span>
+  <section class="deck">
+    <div class="deck-copy">
+      <p class="kicker">Same bull. Other end.</p>
+      <h1>The other cheek of <span class="neon">BULLSHIT</span>.</h1>
+      <p class="lede">
+        Ansem just lit <strong>BULLSHIT</strong>. That’s the mouth of the bull —
+        the tweet, the noise, the print. <strong>$BUTTBULL</strong> is the same animal
+        seen from behind. A bull doesn’t charge with its mouth. It charges with its body.
+      </p>
+    </div>
+    <div class="deck-actions">
+      <a href="https://pump.fun/coin/TBA" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-buy btn-xl">Buy on pump.fun</a>
+      <a href="#signal" class="btn btn-ghost">See the signal</a>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>BULLSHIT</span><span class="dot">◆</span>
+      <span>BUTTBULL</span><span class="dot">◆</span>
+      <span>SAME BULL</span><span class="dot">◆</span>
+      <span>TWO ENDS</span><span class="dot">◆</span>
+      <span>🔥🔥🔥</span><span class="dot">◆</span>
+      <span>THE OTHER CHEEK</span><span class="dot">◆</span>
+      <span>BULLSHIT</span><span class="dot">◆</span>
+      <span>BUTTBULL</span><span class="dot">◆</span>
+      <span>SAME BULL</span><span class="dot">◆</span>
+      <span>TWO ENDS</span><span class="dot">◆</span>
+      <span>🔥🔥🔥</span><span class="dot">◆</span>
+      <span>THE OTHER CHEEK</span><span class="dot">◆</span>
     </div>
   </div>
 
   <main>
-    <section class="section about" id="about">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-visual">
-            <div class="about-frame">
-              <img src="logo.png" alt="ButtBull Coin" />
+    <section class="signal" id="signal">
+      <div class="wrap signal-grid">
+        <div class="signal-copy">
+          <p class="kicker">// the signal</p>
+          <h2>He didn’t write a thread.<br />He dropped fire on <span class="neon">BULLSHIT</span>.</h2>
+          <p>
+            That’s why BULLSHIT is powerful right now. Not a whitepaper.
+            Not a roadmap. Ansem looked at it and said <strong>🔥🔥🔥</strong>.
+            On this timeline, that’s the whole catalyst.
+          </p>
+          <p>
+            The market already knows the trade: when he lights a bull, size follows.
+            <strong>$BUTTBULL</strong> is not a different story. It’s the same bull
+            after you walk around it.
+          </p>
+        </div>
+
+        <article class="tweet">
+          <a class="tweet-card" href="https://x.com/blknoiz06/status/2089946818524086681" target="_blank" rel="noopener noreferrer">
+            <header class="tweet-bar">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>Open on X ↗</span>
+            </header>
+            <p class="tweet-reply">Replying to <em>@BULLSHIT_ANSEM</em></p>
+            <div class="tweet-user">
+              <img src="avatars/ansem.jpg" alt="Ansem" width="44" height="44" />
+              <div>
+                <p class="tweet-name">
+                  Ansem 🐂🀄
+                  <svg viewBox="0 0 22 22" width="16" height="16" aria-label="Verified"><path fill="#1d9bf0" d="M20.396 11c-.018-.646-.215-1.275-.57-1.816-.354-.54-.852-.972-1.438-1.246.223-.607.27-1.264.14-1.897-.13-.633-.437-1.218-.877-1.683-.44-.465-1.004-.8-1.634-.973-.63-.173-1.29-.176-1.92-.01-.447-.468-1.024-.82-1.66-1.015-.637-.195-1.312-.23-1.956-.103-.644.127-1.24.434-1.72.886-.48.452-.83 1.036-1.01 1.688-.603-.22-1.26-.268-1.893-.14-.633.13-1.218.437-1.683.877-.465.44-.8 1.004-.973 1.634-.173.63-.176 1.29-.01 1.92-.468.447-.82 1.024-1.015 1.66-.195.637-.23 1.312-.103 1.956.127.644.434 1.24.886 1.72.452.48 1.036.83 1.688 1.01-.22.603-.268 1.26-.14 1.893.13.633.437 1.218.877 1.683.44.465 1.004.8 1.634.973.63.173 1.29.176 1.92.01.447.468 1.024.82 1.66 1.015.637.195 1.312.23 1.956.103.644-.127 1.24-.434 1.72-.886.48-.452.83-1.036 1.01-1.688.603.22 1.26.268 1.893.14.633-.13 1.218-.437 1.683-.877.465-.44.8-1.004.973-1.634.173-.63.176-1.29.01-1.92.468-.447.82-1.024 1.015-1.66.195-.637.23-1.312.103-1.956-.127-.644-.434-1.24-.886-1.72-.452-.48-1.036-.83-1.688-1.01.22-.603.268-1.26.14-1.893zM9.662 14.85l-3.429-3.428 1.293-1.302 2.072 2.072 4.4-4.794 1.347 1.246z"/></svg>
+                </p>
+                <p class="tweet-handle">@blknoiz06</p>
+              </div>
             </div>
-            <div class="about-glow"></div>
-          </div>
-          <div class="about-copy">
-            <span class="section-label">// THE LORE</span>
-            <h2 class="section-title">The Bull<br /><span class="gold">With a Butt For a Face.</span></h2>
-            <p class="section-text">
-              The market wanted a bull. The timeline wanted a joke.
-              <strong>ButtBull Coin</strong> is both — a photorealistic tank of a
-              mascot with the one feature nobody can unsee. Horns up. Cheeks out.
-              No extra lore required.
-            </p>
-            <p class="section-text">
-              <strong>$BUTTBULL</strong> is the Solana meme that charges first
-              and asks never. No pitch. No utility lecture. Just raw bull energy
-              with a face built for the trenches — and a herd that refuses to sit down.
-            </p>
-            <ul class="meme-stats">
-              <li>
-                <span class="stat-num">2</span>
-                <span class="stat-label">Cheeks</span>
-              </li>
-              <li>
-                <span class="stat-num">∞</span>
-                <span class="stat-label">Charge</span>
-              </li>
-              <li>
-                <span class="stat-num">0</span>
-                <span class="stat-label">Shame</span>
-              </li>
+            <p class="tweet-text">🔥🔥🔥</p>
+            <p class="tweet-meta">5:25 AM · Aug 19, 2026 · <strong>7K</strong> Views</p>
+            <ul class="tweet-stats">
+              <li><strong>11</strong> Replies</li>
+              <li><strong>10</strong> Reposts</li>
+              <li><strong>92</strong> Likes</li>
             </ul>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="thesis" id="thesis">
+      <div class="wrap">
+        <p class="kicker center">// why this is the same power</p>
+        <h2 class="center display">One animal. Two names.</h2>
+        <p class="sub center">
+          If you already get why BULLSHIT is printing, you already get $BUTTBULL.
+          You’re just looking at the other end.
+        </p>
+
+        <div class="pair">
+          <article class="pair-card">
+            <span class="pair-tag">the mouth</span>
+            <h3>BULLSHIT</h3>
+            <p>
+              The front of the bull. The talk. The tweet. The thing the timeline
+              is staring at because Ansem just set it on fire.
+            </p>
+            <ul>
+              <li>What’s printing <em>now</em></li>
+              <li>The call you can screenshot</li>
+              <li>Attention with a ticker on it</li>
+            </ul>
+          </article>
+
+          <div class="pair-join" aria-hidden="true">
+            <span>same</span>
+            <strong>BULL</strong>
           </div>
+
+          <article class="pair-card pair-card-hot">
+            <span class="pair-tag">the charge</span>
+            <h3>BUTTBULL</h3>
+            <p>
+              The rear of the same bull. The part that actually pushes.
+              Same horns. Same fire. The image you can’t unsee once you’ve walked around it.
+            </p>
+            <ul>
+              <li>The engine behind the tweet</li>
+              <li>The cheek the market doesn’t lead with</li>
+              <li>Same thesis, other ticker</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section origin" id="origin">
-      <div class="container">
-        <span class="section-label center">// ORIGIN</span>
-        <h2 class="section-title center">The Charge</h2>
-        <p class="section-sub center">The only thesis that needed a face.</p>
-
-        <div class="origin-card">
-          <p class="origin-quote">Two cheeks. One charge. Zero shame.</p>
-          <p class="origin-text">
-            Somebody mashed <strong>butt</strong> and <strong>bull</strong> together
-            and refused to look away. The horns stayed. The face did not.
-            That was the whole whitepaper.
+    <section class="lore" id="lore">
+      <div class="wrap lore-grid">
+        <div class="lore-visual">
+          <img src="hero-bg.png" alt="ButtBull — the bull with a butt for a face" />
+        </div>
+        <div class="lore-copy">
+          <p class="kicker">// the bio</p>
+          <h2>Why $BUTTBULL hits as hard as BULLSHIT.</h2>
+          <p>
+            Trenches don’t buy utility. They buy a picture that refuses to leave
+            the timeline, attached to a name that already has heat.
+            <strong>BULLSHIT</strong> has the heat — Ansem pointed at it.
           </p>
-          <p class="origin-text">
-            Now <strong>$BUTTBULL</strong> lives on Solana — a meme coin for
-            people who like their gains big and their humor bigger.
-            Get in the herd. The rest is noise.
+          <p>
+            <strong>BUTTBULL</strong> is the same sentence, read backwards.
+            BULL-SHIT is what comes out of the animal. BUTT-BULL is the animal
+            you meet when you stop looking at the mouth. That’s not a stretch.
+            That’s how a bull is built.
           </p>
+          <p>
+            So the trade is simple: if BULLSHIT is powerful because it’s the bull
+            Ansem just lit, $BUTTBULL is powerful for the same reason.
+            You’re not hopping a random mascot. You’re taking the other cheek
+            of a run that’s already on the board.
+          </p>
+          <ul class="marks">
+            <li>
+              <span>1</span>
+              <small>Bull</small>
+            </li>
+            <li>
+              <span>2</span>
+              <small>Ends</small>
+            </li>
+            <li>
+              <span>🔥</span>
+              <small>Same fire</small>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="section memes" id="memes">
-      <div class="container">
-        <span class="section-label center">// MEMES</span>
-        <h2 class="section-title center">The Gallery</h2>
-        <p class="section-sub center">Steal these. Post these. The herd needs content.</p>
+    <section class="memes" id="memes">
+      <div class="wrap">
+        <p class="kicker center">// steal these</p>
+        <h2 class="center display">The gallery</h2>
+        <p class="sub center">Post the rear. The herd needs content.</p>
         <div class="meme-grid">
-          <button class="meme-card" type="button" data-meme="memes/meme-lasers.png" aria-label="Open laser-eyes meme">
+          <button class="meme" type="button" data-meme="memes/meme-lasers.png" aria-label="Open laser-eyes meme">
             <img src="memes/meme-lasers.png" alt="ButtBull laser eyes" loading="lazy" />
           </button>
-          <button class="meme-card" type="button" data-meme="memes/meme-charge.png" aria-label="Open charge meme">
+          <button class="meme" type="button" data-meme="memes/meme-charge.png" aria-label="Open charge meme">
             <img src="memes/meme-charge.png" alt="ButtBull charging" loading="lazy" />
           </button>
-          <button class="meme-card" type="button" data-meme="memes/meme-moon.png" aria-label="Open moon meme">
+          <button class="meme" type="button" data-meme="memes/meme-moon.png" aria-label="Open moon meme">
             <img src="memes/meme-moon.png" alt="ButtBull on the moon" loading="lazy" />
           </button>
-          <button class="meme-card" type="button" data-meme="memes/meme-chad.png" aria-label="Open tuxedo meme">
+          <button class="meme" type="button" data-meme="memes/meme-chad.png" aria-label="Open tuxedo meme">
             <img src="memes/meme-chad.png" alt="ButtBull in a tuxedo" loading="lazy" />
           </button>
-          <button class="meme-card" type="button" data-meme="memes/meme-charts.png" aria-label="Open charts meme">
+          <button class="meme" type="button" data-meme="memes/meme-charts.png" aria-label="Open charts meme">
             <img src="memes/meme-charts.png" alt="ButtBull watching green candles" loading="lazy" />
           </button>
-          <button class="meme-card" type="button" data-meme="memes/meme-shades.png" aria-label="Open sunglasses meme">
+          <button class="meme" type="button" data-meme="memes/meme-shades.png" aria-label="Open sunglasses meme">
             <img src="memes/meme-shades.png" alt="ButtBull with sunglasses" loading="lazy" />
           </button>
         </div>
       </div>
     </section>
 
-    <div class="meme-lightbox" id="meme-lightbox" hidden>
-      <button class="meme-lightbox-close" type="button" aria-label="Close meme">&times;</button>
+    <div class="lightbox" id="meme-lightbox" hidden>
+      <button class="lightbox-close" type="button" aria-label="Close meme">&times;</button>
       <img id="meme-lightbox-img" alt="" />
     </div>
 
-    <section class="section contract" id="contract">
-      <div class="container">
-        <span class="section-label">// CONTRACT</span>
-        <h2 class="section-title center">Token Address</h2>
+    <section class="ca" id="contract">
+      <div class="wrap">
+        <p class="kicker center">// contract</p>
+        <h2 class="center display">Token address</h2>
         <div class="ca-box">
-          <code id="ca-display" class="ca-address">Loading...</code>
-          <button id="copy-ca" class="btn btn-copy" type="button" title="Copy address">
-            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+          <code id="ca-display">Loading...</code>
+          <button id="copy-ca" class="btn btn-buy" type="button" title="Copy address">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
             <span>Copy</span>
           </button>
         </div>
-        <p id="copy-toast" class="copy-toast" role="status" aria-live="polite"></p>
+        <p id="copy-toast" class="toast" role="status" aria-live="polite"></p>
       </div>
     </section>
 
-    <section class="section chart-section" id="chart">
-      <div class="container">
-        <span class="section-label">// LIVE CHART</span>
-        <h2 class="section-title center">DexScreener</h2>
-        <p class="section-sub center">Watch $BUTTBULL pump in real time. Not financial advice. Probably.</p>
-        <div class="chart-wrapper">
+    <section class="chart" id="chart">
+      <div class="wrap">
+        <p class="kicker center">// live chart</p>
+        <h2 class="center display">DexScreener</h2>
+        <p class="sub center">Watch $BUTTBULL. Not financial advice. Probably.</p>
+        <div class="chart-frame">
           <div id="chart-placeholder" class="chart-placeholder hidden">
-            <p>CA is 9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump. Chart goes live when the token launches.</p>
+            <p>Chart goes live with the pair. CA is on the page.</p>
           </div>
           <iframe
             id="dexscreener-embed"
@@ -229,64 +299,55 @@
       </div>
     </section>
 
-    <section class="section buy" id="buy">
-      <div class="container">
-        <span class="section-label">// HOW TO BUY ON PUMP.FUN</span>
-        <h2 class="section-title center">Get Your <span class="gold">$BUTTBULL</span></h2>
+    <section class="buy" id="buy">
+      <div class="wrap">
+        <p class="kicker center">// how to buy</p>
+        <h2 class="center display">Get on the other end</h2>
         <div class="steps">
-          <article class="step-card">
-            <span class="step-num">01</span>
-            <h3>Get a Wallet</h3>
-            <p>Download Phantom or your favorite Solana wallet. Fund it with SOL.</p>
+          <article>
+            <span>01</span>
+            <h3>Wallet</h3>
+            <p>Phantom or any Solana wallet. Fund it with SOL.</p>
           </article>
-          <article class="step-card">
-            <span class="step-num">02</span>
-            <h3>Go to pump.fun</h3>
-            <p>Head to our pump.fun page and connect your wallet. That's where $BUTTBULL lives.</p>
+          <article>
+            <span>02</span>
+            <h3>pump.fun</h3>
+            <p>Open the official $BUTTBULL page and connect.</p>
           </article>
-          <article class="step-card">
-            <span class="step-num">03</span>
-            <h3>Swap SOL → $BUTTBULL</h3>
-            <p>Enter how much SOL you want to swap and hit buy. Verify the CA matches official links.</p>
+          <article>
+            <span>03</span>
+            <h3>Swap</h3>
+            <p>SOL → $BUTTBULL. Match the CA on this site first.</p>
           </article>
-          <article class="step-card">
-            <span class="step-num">04</span>
+          <article>
+            <span>04</span>
             <h3>Charge</h3>
-            <p>Get in the herd. The rest is noise.</p>
+            <p>Same bull as BULLSHIT. You’re just standing behind it.</p>
           </article>
         </div>
-        <div class="buy-cta">
-          <a href="https://pump.fun/coin/9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-pump btn-lg">Buy on pump.fun</a>
-          <a href="https://t.me/buttbullsol" data-telegram target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">Join Telegram</a>
-          <a href="https://x.com/buttbullsol" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">Follow on X</a>
+        <div class="buy-row">
+          <a href="https://pump.fun/coin/TBA" data-pumpfun target="_blank" rel="noopener noreferrer" class="btn btn-buy btn-xl">Buy on pump.fun</a>
+          <a href="https://t.me/BUTTBULL_ANSEM" data-telegram target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Telegram</a>
+          <a href="https://x.com/BUTTBULL_ANSEM" data-twitter target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Follow on X</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="logo.png" alt="" class="footer-logo" />
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <div class="foot-brand">
+        <span class="iris">
+          <img src="logo.png" alt="" />
+        </span>
         <div>
           <strong>ButtBull Coin</strong>
-          <span>$BUTTBULL — pump.fun / Solana</span>
+          <span>The other end of BULLSHIT. $BUTTBULL on Solana.</span>
         </div>
       </div>
-      <div class="footer-links">
-        <a href="https://pump.fun/coin/9U7SRJ3aB6SaD7RpPhuFfRmK8GypcXdDUUGvzEtPpump" data-pumpfun target="_blank" rel="noopener noreferrer" class="footer-link footer-pump">pump.fun</a>
-        <a href="https://t.me/buttbullsol" data-telegram target="_blank" rel="noopener noreferrer" class="footer-link footer-tg">
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-          Telegram
-        </a>
-        <a href="https://x.com/buttbullsol" data-twitter target="_blank" rel="noopener noreferrer" class="footer-link footer-x">
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          Follow
-        </a>
-      </div>
-      <p class="footer-disclaimer">
-        $BUTTBULL is a meme token with no intrinsic value or expectation of financial return. This is not financial advice.
-        DYOR. ButtBull Coin is a community-driven project.
+      <p class="disclaimer">
+        $BUTTBULL is a meme token with no intrinsic value or expectation of financial return.
+        This is not financial advice. DYOR. Community-driven. Not affiliated with Ansem.
       </p>
     </div>
   </footer>
