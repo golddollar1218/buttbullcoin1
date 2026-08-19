@@ -1,5 +1,5 @@
 const CONFIG = {
-  tokenAddress: "TBA",
+  tokenAddress: "768m4oL2PSpL832KQ7LBGDJGTLMvWQB2GETYRHM2pump",
   dexScreenerPair: "",
   pumpFunUrl: "",
   twitter: "https://x.com/BUTTBULL_ANSEM",
